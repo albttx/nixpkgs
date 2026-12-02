@@ -44,7 +44,7 @@
       "claude"
       "claude-code"
       "codex"
-      "cursor"
+      "grok-build-app" # formerly "cursor", renamed upstream
       "cursor-cli"
       "discord"
       "displaybuddy"
