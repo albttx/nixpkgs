@@ -40,6 +40,12 @@
       flake = false;
     };
 
+    # Private repo: fetched over SSH with the user's GitHub key.
+    cal-notifyer = {
+      url = "git+ssh://git@github.com/albttx/cal-notifyer";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
+
     mcp-nhost = {
       url = "github:nhost/mcp-nhost";
       # Don't follow nixpkgs-stable: mcp-nhost's bundled go overlay pins `go_1_24`,

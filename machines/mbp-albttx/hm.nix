@@ -38,6 +38,8 @@
         ../../modules/shells
 
         # import editors
+        inputs.cal-notifyer.homeManagerModules.default
+
         ../../modules/neovim
         ../../modules/emacs
         ../../modules/vscode
@@ -71,6 +73,9 @@
         herdr
         homepod-say
       ];
+
+      # Menu bar app announcing calendar events, started at login.
+      services.cal-notifyer.enable = true;
 
     };
   };

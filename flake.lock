@@ -16,6 +16,26 @@
         "type": "github"
       }
     },
+    "cal-notifyer": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-stable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796035857,
+        "narHash": "sha256-BiSWXZvqEaWqbCcDZzweG+lROyZzusNI/H+Tq4obNtw=",
+        "ref": "refs/heads/main",
+        "rev": "701a1d1fbde68cab5bd993189166796aef261048",
+        "revCount": 8,
+        "type": "git",
+        "url": "ssh://git@github.com/albttx/cal-notifyer"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/albttx/cal-notifyer"
+      }
+    },
     "catppuccin-kitty": {
       "flake": false,
       "locked": {
@@ -319,6 +339,7 @@
     "root": {
       "inputs": {
         "awesome-git": "awesome-git",
+        "cal-notifyer": "cal-notifyer",
         "catppuccin-kitty": "catppuccin-kitty",
         "flake-utils": "flake-utils",
         "home-manager": "home-manager",
