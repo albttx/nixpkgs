@@ -19,6 +19,7 @@
       "libtool"
 
       "supabase"
+      "temporal" # Temporal CLI, a formula (there is no cask)
     ];
 
     taps = [
@@ -44,7 +45,7 @@
       "claude"
       "claude-code"
       "codex"
-      "cursor"
+      "grok-build-app" # formerly "cursor", renamed upstream
       "cursor-cli"
       "discord"
       "displaybuddy"
@@ -63,8 +64,10 @@
       # "libiconv" # lib required for rust
 
       "notion"
+      "nvidia-geforce-now"
       "obsidian"
       #"orbstack"
+      "openvpn-connect"
 
       "protonvpn"
       "proton-drive"
