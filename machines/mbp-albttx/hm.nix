@@ -69,6 +69,7 @@
         higgsfield-cli
         multica
         herdr
+        homepod-say
       ];
 
     };

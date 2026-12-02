@@ -106,6 +106,7 @@
         gno = import ./overlays/gno.nix;
         gno-indexer = import ./overlays/gno-indexer.nix;
         p = import ./overlays/p.nix;
+        homepod-say = import ./overlays/homepod-say.nix;
         mcp-nhost = _: prev: {
           mcp-nhost = inputs.mcp-nhost.packages.${prev.stdenv.system}.mcp-nhost;
         };
