@@ -92,6 +92,7 @@
       "todoist-app"
 
       "whatsapp"
+      "windows-app"
 
       # zed code editor
       # TODO: install via nix, currently it's broken
