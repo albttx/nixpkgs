@@ -38,8 +38,6 @@
 
     hasura-cli
 
-    # pkgs-master.nhost-cli
-    mcp-nhost
     # pkgs-master.supabase-cli
 
     # ai tools live in ./ai
