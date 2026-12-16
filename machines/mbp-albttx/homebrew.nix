@@ -57,6 +57,7 @@
 
       "ghostty"
       "google-chrome"
+      "google-drive"
       "grok-bot"
 
       # "ledger-wallet"
